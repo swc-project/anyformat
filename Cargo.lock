@@ -75,7 +75,7 @@ checksum = "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7"
 
 [[package]]
 name = "anyfiles"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles_malloc",
  "codspeed-divan-compat",
@@ -85,7 +85,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_archive"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "anyfiles_malloc",
  "chrono",
@@ -103,7 +103,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_archive_node"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "anyfiles",
  "anyfiles_archive",
@@ -116,7 +116,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_archive_python"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "anyfiles",
  "anyfiles_archive",
@@ -128,7 +128,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_audio"
-version = "0.2.7"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -140,7 +140,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_audio_node"
-version = "0.2.7"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_audio",
@@ -153,7 +153,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_audio_python"
-version = "0.2.7"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_audio",
@@ -165,7 +165,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_font"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -184,7 +184,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_font_node"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_font",
@@ -197,7 +197,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_font_python"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_font",
@@ -209,7 +209,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_image"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -225,7 +225,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_image_node"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_image",
@@ -238,7 +238,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_image_python"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "anyfiles",
  "anyfiles_image",
@@ -263,7 +263,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_node"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -275,7 +275,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_office"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "base64-simd",
  "chrono",
@@ -291,7 +291,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_office_node"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -304,7 +304,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_office_python"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -316,7 +316,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_pdf"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "aes",
  "anyfiles_malloc",
@@ -330,7 +330,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_pdf_node"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -343,7 +343,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_pdf_python"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -363,7 +363,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_python"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -374,7 +374,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_video"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "anyfiles",
  "serde",
@@ -382,7 +382,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_video_node"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",
@@ -396,7 +396,7 @@ dependencies = [
 
 [[package]]
 name = "anyfiles_video_python"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "anyfiles",
  "anyfiles_malloc",

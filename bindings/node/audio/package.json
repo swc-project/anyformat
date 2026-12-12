@@ -1,6 +1,6 @@
 {
   "name": "@swc/anyfiles-audio",
-  "version": "0.2.7",
+  "version": "0.3.0",
   "description": "High-performance audio processing for Node.js",
   "license": "Apache-2.0",
   "repository": {
